@@ -100,7 +100,6 @@ umap-learn = ">=0.5.7,<0.6"
 dataframe_image = ">=0.1.1,<0.2"
 osmnx = ">=2.1.0,<3"
 sqlite = ">=3.53.1,<4"
-"." = "*"
 
 [tool.pixi.pypi-dependencies]
 core = { path = ".", editable = true }
